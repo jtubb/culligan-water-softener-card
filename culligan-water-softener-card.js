@@ -406,7 +406,7 @@ class CulliganWaterSoftenerCard extends HTMLElement {
               <span class="primary-value" id="salt-value">--</span>
               <span class="primary-unit">lbs</span>
             </div>
-            <div class="primary-secondary" id="salt-secondary">-- / -- lbs capacity</div>
+            <div class="primary-secondary" id="salt-secondary">-- lbs capacity</div>
             <div class="progress-container">
               <div class="progress-bar" id="salt-bar" style="width: 0%; background: var(--isa-normal);"></div>
               <span class="progress-text" id="salt-percent">--%</span>
@@ -653,7 +653,7 @@ class CulliganWaterSoftenerCard extends HTMLElement {
     saltLevelEl.textContent = isNaN(saltLevel) ? '--' : saltLevel.toFixed(0);
 
     const saltSecondary = this.shadowRoot.getElementById('salt-secondary');
-    saltSecondary.textContent = `${saltPercent.toFixed(0)}% / ${saltCapacity.toFixed(0)} lbs capacity`;
+    saltSecondary.textContent = `${saltCapacity.toFixed(0)} lbs capacity`;
 
     const saltBar = this.shadowRoot.getElementById('salt-bar');
     const saltPercentDisplay = Math.min(100, Math.max(0, saltPercent));
